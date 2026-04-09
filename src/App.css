@@ -1,0 +1,33 @@
+.app-container {
+  max-width: 500px;
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  background-color: var(--bg-color);
+}
+
+.rv-nav-bar {
+  background-color: white !important;
+}
+
+.rv-nav-bar__title {
+  font-weight: bold !important;
+  font-size: 18px !important;
+}
+
+.rv-button--primary {
+  background: var(--btn-gradient) !important;
+  border: none !important;
+}
+
+.border-primary {
+  border-color: #4facfe !important;
+}
+
+.bg-primary {
+  background-color: #4facfe !important;
+}
+
+.text-primary {
+  color: #4facfe !important;
+}
